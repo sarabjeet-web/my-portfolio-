@@ -1,33 +1,186 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Websites</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <style>
-        body {
-            font-family: Arial;
-            text-align: center;
-            background: #111827;
-            color: white;
-            padding: 40px 15px;
-        }
-        a {
-            display: block;
-            background: #16a34a;
-            color: white;
-            padding: 18px;
-            margin: 20px auto;
-            max-width: 300px;
-            text-decoration: none;
-            border-radius: 10px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarabjeet | Website Designer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080d1b;
+  color: white;
+  line-height: 1.6;
+}
+
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #202a40;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #55b8ff;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px 75px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+
+.hero h2 {
+  color: #55b8ff;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #b5bfd0;
+  max-width: 550px;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  background: #087eeb;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+section {
+  padding: 45px 8%;
+  text-align: center;
+}
+
+h2.section-title {
+  font-size: 30px;
+  margin-bottom: 25px;
+  color: #55b8ff;
+}
+
+.projects {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.card {
+  background: #141e32;
+  border: 1px solid #273650;
+  border-radius: 14px;
+  padding: 30px 20px;
+  width: 280px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #b5bfd0;
+}
+
+.card a {
+  display: inline-block;
+  background: #087eeb;
+  padding: 10px 20px;
+  border-radius: 7px;
+  color: white;
+  text-decoration: none;
+  margin-top: 18px;
+}
+
+.contact {
+  background: #101a2d;
+  padding: 55px 20px;
+}
+
+.whatsapp {
+  background: #16b957;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  color: #8996aa;
+  font-size: 14px;
+}
+</style>
 </head>
+
 <body>
-    <h1>Welcome!</h1>
-    <h2>My Websites</h2>
-    <a href="royal-food-corner.html">Royal Food Corner</a>
-    <a href="power-fitness.html">Power Fitness</a>
+
+<header>
+  <div class="logo">SARABJEET.</div>
+  <div>My Portfolio</div>
+</header>
+
+<div class="hero">
+  <h1>Hi, I'm Sarabjeet 👋</h1>
+  <h2>Website Designer & Creator</h2>
+  <p>
+    I create modern, attractive and mobile-friendly
+    websites that help businesses grow online.
+  </p>
+  <a class="btn" href="#projects">Explore My Work</a>
+</div>
+
+<section id="projects">
+  <h2 class="section-title">My Projects</h2>
+
+  <div class="projects">
+
+    <div class="card">
+      <h3>🍔 Royal Food Corner</h3>
+      <p>A food website project with an attractive design.</p>
+      <a href="royal-food-corner.html">Visit Website</a>
+    </div>
+
+    <div class="card">
+      <h3>💪 Power Fitness</h3>
+      <p>A fitness website project with a modern look.</p>
+      <a href="power-fitness.html">Visit Website</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact">
+  <h2 class="section-title">Have a Project in Mind?</h2>
+  <p>Let's create something amazing together!</p>
+
+  <a class="btn whatsapp"
+  href="https://wa.me/919540740297?text=Hello%20Sarabjeet,%20I%20want%20a%20website."
+  target="_blank">
+  Chat With Me on WhatsApp
+  </a>
+</section>
+
+<footer>
+  © 2026 Sarabjeet | All Rights Reserved.
+</footer>
+
 </body>
 </html>
+
